@@ -13,7 +13,7 @@ Github : https://github.com/finnianryan/chat-cipher
 
 ### 工作原理
 
-加密流水线遵循 **Encrypt-then-MAC** 范式，直接基于原生 **Web Crypto API** 构建（零第三方加密库依赖）。默认采用 **Protocol v2** 协议，同时向下兼容 v1。
+加密工作流遵循 **Encrypt-then-MAC** 范式，直接基于原生 **Web Crypto API** 构建（零第三方加密库依赖）。默认采用 **Protocol v2** 协议，同时向下兼容 v1。
 
 #### 1. 绑定接收方的密钥派生（KDF）
 通信双方需提供一致的**接收方名称（Recipient）**与**口令（Passphrase）或随机密钥（Random Key）**。接收方名称会先经过规范化处理（去除手机端复制粘贴带来的零宽字符 / BiDi 双向控制字符，并执行 Unicode NFC 规范化）：
