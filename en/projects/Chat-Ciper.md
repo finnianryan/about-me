@@ -1,6 +1,8 @@
 
 An encryption program
 
+---
+
 ### Project Overview
 
 **chat-cipher** is a **local, zero-storage, offline end-to-end cipher compiler** available as both a **single-file offline HTML web app** and a **Node.js CLI**. It encrypts arbitrary UTF-8 text (including multilingual characters, symbols, and Emoji) and encodes it into **pure ASCII letters (`A-Za-z`)**, allowing lossless transmission over SMS, messaging apps, email, or any plain-text channel without triggering link detection, special-character escaping, or encoding truncation.

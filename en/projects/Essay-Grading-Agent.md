@@ -1,6 +1,8 @@
 
 A multi-agent AI grading framework for Chinese essays
 
+---
+
 **Disclaimers**
  1. **Confidentiality Notice**: This scoring architecture originates from a real-world project I worked on during my internship. Because specific business details are proprietary and confidential, only the core grading framework that I personally designed has been abstracted and presented here, with all sensitive business data and private implementations omitted.
 2. **Historical Context**: This project was built between late 2025 and early 2026, when the reasoning and multimodal capabilities of LLMs were still relatively limited. As a result, the architecture relies heavily on workflow constraints and multi-judge safeguards. With the rapid advancement of foundation models, there is clear room to simplify and optimize this design—feedback and discussion are welcome.
